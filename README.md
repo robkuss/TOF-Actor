@@ -1,1 +1,1 @@
-Flash grbl_lib/grbl_test.ino, then your desired gcode
+Flash grbl_test/grbl_test.ino, then your desired gcode
