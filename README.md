@@ -12,11 +12,11 @@ This repository contains code and setup instructions for an actor system designe
 
 - Arduino Uno
 - CNC Shield
-- Stepper Motor
 - Motor Driver
-- Time of Flight Sensor (ToF)
+- Stepper Motor
 - Movable Wall
-- Universal Gcode Sender (UGS)
+
+For the .STL files of the station and especially the moving obstacle, please refer to the resources repository.
 
 ## Prerequisites
 
