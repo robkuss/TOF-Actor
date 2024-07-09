@@ -14,7 +14,6 @@ This repository contains code and setup instructions for an actor system designe
 - CNC Shield
 - Motor Driver
 - Stepper Motor
-- Time of Flight Sensor (ToF)
 - Movable Wall
 
 For the .STL files of the station and especially the moving obstacle, please refer to the resources repository.
